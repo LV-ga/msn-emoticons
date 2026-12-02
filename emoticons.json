@@ -1,0 +1,458 @@
+[
+ {
+  "name": "msn_airplane",
+  "title": "Airplane",
+  "shortcut": "(ap)",
+  "animated": false
+ },
+ {
+  "name": "msn_angel",
+  "title": "Angel",
+  "shortcut": "(A)",
+  "animated": false
+ },
+ {
+  "name": "msn_angry",
+  "title": "Angry smile",
+  "shortcut": ":@",
+  "animated": false
+ },
+ {
+  "name": "msn_auto",
+  "title": "Auto",
+  "shortcut": "(au)",
+  "animated": false
+ },
+ {
+  "name": "msn_baring_teeth",
+  "title": "Baring teeth smile",
+  "shortcut": "8o|",
+  "animated": false
+ },
+ {
+  "name": "msn_be_right_back",
+  "title": "Be right back",
+  "shortcut": "(brb)",
+  "animated": false
+ },
+ {
+  "name": "msn_beer_mug",
+  "title": "Beer mug",
+  "shortcut": "(B)",
+  "animated": false
+ },
+ {
+  "name": "msn_birthday_cake",
+  "title": "Birthday cake",
+  "shortcut": "(^)",
+  "animated": true
+ },
+ {
+  "name": "msn_black_sheep",
+  "title": "Black sheep",
+  "shortcut": "(bah)",
+  "animated": false
+ },
+ {
+  "name": "msn_bowl",
+  "title": "Bowl",
+  "shortcut": "(||)",
+  "animated": false
+ },
+ {
+  "name": "msn_boy",
+  "title": "Boy",
+  "shortcut": "(Z)",
+  "animated": false
+ },
+ {
+  "name": "msn_broken_heart",
+  "title": "Broken heart",
+  "shortcut": "(U)",
+  "animated": false
+ },
+ {
+  "name": "msn_bunny",
+  "title": "Bunny",
+  "shortcut": "('.')",
+  "animated": false
+ },
+ {
+  "name": "msn_camera",
+  "title": "Camera",
+  "shortcut": "(P)",
+  "animated": false
+ },
+ {
+  "name": "msn_cat",
+  "title": "Cat face",
+  "shortcut": "(@)",
+  "animated": false
+ },
+ {
+  "name": "msn_clock",
+  "title": "Clock",
+  "shortcut": "(O)",
+  "animated": false
+ },
+ {
+  "name": "msn_coffee_cup",
+  "title": "Coffee cup",
+  "shortcut": "(C)",
+  "animated": false
+ },
+ {
+  "name": "msn_computer",
+  "title": "Computer",
+  "shortcut": "(co)",
+  "animated": false
+ },
+ {
+  "name": "msn_confused",
+  "title": "Confused smile",
+  "shortcut": ":S",
+  "animated": false
+ },
+ {
+  "name": "msn_crying",
+  "title": "Crying face",
+  "shortcut": ":'(",
+  "animated": true
+ },
+ {
+  "name": "msn_devil",
+  "title": "Devil",
+  "shortcut": "(6)",
+  "animated": false
+ },
+ {
+  "name": "msn_disappointed",
+  "title": "Disappointed smile",
+  "shortcut": ":|",
+  "animated": false
+ },
+ {
+  "name": "msn_dog",
+  "title": "Dog face",
+  "shortcut": "(&)",
+  "animated": false
+ },
+ {
+  "name": "msn_dont_tell_anyone",
+  "title": "Don't tell anyone smile",
+  "shortcut": ":-#",
+  "animated": false
+ },
+ {
+  "name": "msn_e_mail",
+  "title": "E-mail",
+  "shortcut": "(E)",
+  "animated": false
+ },
+ {
+  "name": "msn_embarrassed",
+  "title": "Embarrassed smile",
+  "shortcut": ":$",
+  "animated": false
+ },
+ {
+  "name": "msn_eye_rolling",
+  "title": "Eye-rolling smile",
+  "shortcut": "8-)",
+  "animated": true
+ },
+ {
+  "name": "msn_filmstrip",
+  "title": "Filmstrip",
+  "shortcut": "(~)",
+  "animated": false
+ },
+ {
+  "name": "msn_gift_with_a_bow",
+  "title": "Gift with a bow",
+  "shortcut": "(G)",
+  "animated": false
+ },
+ {
+  "name": "msn_girl",
+  "title": "Girl",
+  "shortcut": "(X)",
+  "animated": false
+ },
+ {
+  "name": "msn_goat",
+  "title": "Goat",
+  "shortcut": "(nnh)",
+  "animated": false
+ },
+ {
+  "name": "msn_high_five",
+  "title": "High five!",
+  "shortcut": "(h5)",
+  "animated": false
+ },
+ {
+  "name": "msn_hot",
+  "title": "Hot smile",
+  "shortcut": "(H)",
+  "animated": false
+ },
+ {
+  "name": "msn_i_dont_know",
+  "title": "I don't know smile",
+  "shortcut": ":^)",
+  "animated": true
+ },
+ {
+  "name": "msn_island_with_a_palm_tree",
+  "title": "Island with a palm tree",
+  "shortcut": "(ip)",
+  "animated": false
+ },
+ {
+  "name": "msn_left_hug",
+  "title": "Left hug",
+  "shortcut": "({)",
+  "animated": false
+ },
+ {
+  "name": "msn_light_bulb",
+  "title": "Light bulb",
+  "shortcut": "(I)",
+  "animated": false
+ },
+ {
+  "name": "msn_lightning",
+  "title": "Lightning",
+  "shortcut": "(li)",
+  "animated": true
+ },
+ {
+  "name": "msn_martini_glass",
+  "title": "Martini glass",
+  "shortcut": "(D)",
+  "animated": false
+ },
+ {
+  "name": "msn_messenger",
+  "title": "Messenger",
+  "shortcut": "(M)",
+  "animated": false
+ },
+ {
+  "name": "msn_mobile_phone",
+  "title": "Mobile phone",
+  "shortcut": "(mp)",
+  "animated": false
+ },
+ {
+  "name": "msn_money",
+  "title": "Money",
+  "shortcut": "(mo)",
+  "animated": false
+ },
+ {
+  "name": "msn_nerd",
+  "title": "Nerd smile",
+  "shortcut": "8-|",
+  "animated": false
+ },
+ {
+  "name": "msn_note",
+  "title": "Note",
+  "shortcut": "(8)",
+  "animated": false
+ },
+ {
+  "name": "msn_open_mouthed",
+  "title": "Open-mouthed smile",
+  "shortcut": ":D",
+  "animated": false
+ },
+ {
+  "name": "msn_party",
+  "title": "Party smile",
+  "shortcut": "<:o)",
+  "animated": true
+ },
+ {
+  "name": "msn_pizza",
+  "title": "Pizza",
+  "shortcut": "(pi)",
+  "animated": false
+ },
+ {
+  "name": "msn_plate",
+  "title": "Plate",
+  "shortcut": "(pl)",
+  "animated": false
+ },
+ {
+  "name": "msn_rainbow",
+  "title": "Rainbow",
+  "shortcut": "(R)",
+  "animated": false
+ },
+ {
+  "name": "msn_red_heart",
+  "title": "Red heart",
+  "shortcut": "(L)",
+  "animated": false
+ },
+ {
+  "name": "msn_red_lips",
+  "title": "Red lips",
+  "shortcut": "(K)",
+  "animated": false
+ },
+ {
+  "name": "msn_red_rose",
+  "title": "Red rose",
+  "shortcut": "(F)",
+  "animated": false
+ },
+ {
+  "name": "msn_right_hug",
+  "title": "Right hug",
+  "shortcut": "(})",
+  "animated": false
+ },
+ {
+  "name": "msn_sad",
+  "title": "Sad smile",
+  "shortcut": ":(",
+  "animated": false
+ },
+ {
+  "name": "msn_sarcastic",
+  "title": "Sarcastic smile",
+  "shortcut": "^o)",
+  "animated": false
+ },
+ {
+  "name": "msn_secret_telling",
+  "title": "Secret telling smile",
+  "shortcut": ":-*",
+  "animated": false
+ },
+ {
+  "name": "msn_sick",
+  "title": "Sick smile",
+  "shortcut": "+o(",
+  "animated": false
+ },
+ {
+  "name": "msn_sleeping_half_moon",
+  "title": "Sleeping half-moon",
+  "shortcut": "(S)",
+  "animated": false
+ },
+ {
+  "name": "msn_sleepy",
+  "title": "Sleepy smile",
+  "shortcut": "|-)",
+  "animated": true
+ },
+ {
+  "name": "msn_smile_with_tongue_out",
+  "title": "Smile with tongue out",
+  "shortcut": ":P",
+  "animated": false
+ },
+ {
+  "name": "msn_smile",
+  "title": "Smile",
+  "shortcut": ":)",
+  "animated": false
+ },
+ {
+  "name": "msn_snail",
+  "title": "Snail",
+  "shortcut": "(sn)",
+  "animated": false
+ },
+ {
+  "name": "msn_soccer_ball",
+  "title": "Soccer ball",
+  "shortcut": "(so)",
+  "animated": false
+ },
+ {
+  "name": "msn_star",
+  "title": "Star",
+  "shortcut": "(*)",
+  "animated": false
+ },
+ {
+  "name": "msn_storm_cloud",
+  "title": "Storm cloud",
+  "shortcut": "(st)",
+  "animated": false
+ },
+ {
+  "name": "msn_sun",
+  "title": "Sun",
+  "shortcut": "(#)",
+  "animated": false
+ },
+ {
+  "name": "msn_surprised",
+  "title": "Surprised smile",
+  "shortcut": ":-O",
+  "animated": false
+ },
+ {
+  "name": "msn_telephone_receiver",
+  "title": "Telephone receiver",
+  "shortcut": "(T)",
+  "animated": false
+ },
+ {
+  "name": "msn_thinking",
+  "title": "Thinking smile",
+  "shortcut": "*-)",
+  "animated": true
+ },
+ {
+  "name": "msn_thumbs_down",
+  "title": "Thumbs down",
+  "shortcut": "(N)",
+  "animated": false
+ },
+ {
+  "name": "msn_thumbs_up",
+  "title": "Thumbs up",
+  "shortcut": "(Y)",
+  "animated": false
+ },
+ {
+  "name": "msn_turtle",
+  "title": "Turtle",
+  "shortcut": "(tu)",
+  "animated": false
+ },
+ {
+  "name": "msn_umbrella",
+  "title": "Umbrella",
+  "shortcut": "(um)",
+  "animated": false
+ },
+ {
+  "name": "msn_vampire_bat",
+  "title": "Vampire bat",
+  "shortcut": ":[",
+  "animated": true
+ },
+ {
+  "name": "msn_wilted_rose",
+  "title": "Wilted rose",
+  "shortcut": "(W)",
+  "animated": false
+ },
+ {
+  "name": "msn_winking",
+  "title": "Winking smile",
+  "shortcut": ";)",
+  "animated": true
+ }
+]
